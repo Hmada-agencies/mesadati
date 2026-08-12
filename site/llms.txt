@@ -1,0 +1,47 @@
+# Mesadati
+
+> Digital marketing for independent restaurants in Israel. A WhatsApp bot that answers
+> customers 24/7 and takes table reservations, restaurant websites, customer tracking,
+> and vertical video. Hebrew, Arabic and English. Based in Jerusalem, works remotely.
+
+## What we do
+
+- **WhatsApp bot** — answers customer questions (hours, menu, delivery areas) in seconds,
+  around the clock, and takes table reservations with confirmation. Handles Hebrew and
+  Arabic in the same conversation. Built on the official WhatsApp Cloud API.
+- **Restaurant website** — menu, hours, location, and a reservation button that opens
+  WhatsApp. Built to the Israeli accessibility standard (WCAG 2.0 AA / TI 5568).
+- **Customer tracking** — a record of who ordered and when, so one-time customers are not
+  lost. Follow-up contact only with the customer's prior consent.
+- **Video** — vertical videos with Hebrew captions, ready for social and paid campaigns.
+
+## How the bot behaves
+
+The bot answers only from the restaurant's own data file (menu, prices, hours, delivery
+areas). It does not invent information. Any question the file does not answer is handed
+to the restaurant team. Questions about allergens, food sensitivities, kosher and halal
+are always handed to a human, even when the answer appears obvious.
+
+## Offer
+
+The first 3 restaurants receive the bot at no cost, in exchange for permission to use the
+restaurant's name as an example and a short line of feedback. The initial consultation is
+free with no commitment.
+
+## Honest status
+
+Demonstrations on the site are based on a sample restaurant, not on a client. We publish
+no client names, testimonials, or performance figures, because we do not yet have a
+completed case study to cite.
+
+## Contact
+
+- WhatsApp / phone: +972 53 961 0399
+- Site: https://mesadati.netlify.app/
+
+## Pages
+
+- [Home](https://mesadati.netlify.app/)
+- [Terms of use](https://mesadati.netlify.app/terms.html)
+- [Privacy policy](https://mesadati.netlify.app/privacy.html)
+- [Accessibility statement](https://mesadati.netlify.app/accessibility.html)

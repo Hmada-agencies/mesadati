@@ -1,0 +1,65 @@
+{
+  "id": "2026-08-10-bot-answers-2340",
+  "date": "2026-08-10",
+  "pillar": "proof",
+  "lang": "he",
+  "topic": "הבוט עונה ב-23:40 על \"פתוחים עכשיו?\"",
+
+  "hook": "השעה 23:40. לקוח שואל \"פתוחים?\". אף אחד לא עונה.",
+
+  "scenes": [
+    {
+      "n": 1,
+      "duration": 2.5,
+      "caption": "השעה 23:40",
+      "highlight": "23:40",
+      "visual": "generated",
+      "image_prompt": "cinematic editorial photography, warm amber and deep brown palette, soft directional light, shallow depth of field, premium restaurant mood, 9:16 vertical composition, subject off-center leaving clean negative space in the lower third for text overlay, no text, no letters, no watermark, a closed restaurant at night seen from the empty street, warm light still glowing behind the glass, wet pavement reflections, no people",
+      "animate": true,
+      "motion_prompt": "slow push in"
+    },
+    {
+      "n": 2,
+      "duration": 3.5,
+      "caption": "4 הודעות. אף אחת לא נענתה.",
+      "highlight": "4",
+      "visual": "generated",
+      "image_prompt": "cinematic editorial photography, warm amber and deep brown palette, soft directional light, shallow depth of field, premium restaurant mood, 9:16 vertical composition, subject off-center leaving clean negative space in the lower third for text overlay, no text, no letters, no watermark, a phone face-up on a dark restaurant counter, screen glowing but content unreadable and out of focus, hands not visible, closing time atmosphere",
+      "motion_prompt": "subtle handheld drift"
+    },
+    {
+      "n": 3,
+      "duration": 14,
+      "caption": "3 שניות. אוטומטי.",
+      "highlight": "3 שניות",
+      "visual": "screen",
+      "source_note": "تسجيل شاشة حقيقي للتلفون: افتح واتساب، ابعت من رقم تاني السؤال بالعبري «היי, פתוחים עכשיו?»، وخلي البوت يرد فوراً بساعات العمل ويسأل إذا بده يحجز. سجّل من لحظة إرسال الرسالة لحد رد البوت — بدون قص. عمودي 1080×1920، وخلي الوقت بالشاشة يبين 23:40 لو بتقدر."
+    },
+    {
+      "n": 4,
+      "duration": 4,
+      "caption": "בלי אפליקציה. בלי עובד נוסף.",
+      "visual": "generated",
+      "image_prompt": "cinematic editorial photography, warm amber and deep brown palette, soft directional light, shallow depth of field, premium restaurant mood, 9:16 vertical composition, subject off-center leaving clean negative space in the lower third for text overlay, no text, no letters, no watermark, a set restaurant table for four, candle lit, warm brass cutlery, empty and waiting, over the shoulder angle, no people",
+      "motion_prompt": "slow pan left"
+    },
+    {
+      "n": 5,
+      "duration": 4.5,
+      "caption": "כתוב לי \"בוט\" בדיאם",
+      "highlight": "בוט",
+      "visual": "generated",
+      "image_prompt": "cinematic editorial photography, warm amber and deep brown palette, soft directional light, shallow depth of field, premium restaurant mood, 9:16 vertical composition, subject off-center leaving clean negative space in the lower third for text overlay, no text, no letters, no watermark, close up of a chef's hands plating a dish under warm light, dark background, hands only",
+      "motion_prompt": "gentle parallax"
+    }
+  ],
+
+  "caption_post": "לקוח ששולח הודעה ב-23:40 לא מחכה לבוקר.\nהוא שולח לעוד שתי מסעדות.\n\nהבוט עונה תוך 3 שניות, 24/7 — ומחזיק את ההזמנה אצלך.\nבלי אפליקציה, בלי עובד נוסף.\n\nכתוב לי \"בוט\" בדיאם — אשלח לך הדגמה על המסעדה שלך.",
+
+  "hashtags": ["#מסעדות", "#מסעדנים", "#בעלי_עסקים", "#וואטסאפ_עסקי", "#שירות_לקוחות", "#עסקים_קטנים", "#ירושלים"],
+
+  "cta": "כתוב לי \"בוט\" בדיאם — אשלח לך הדגמה על המסעדה שלך.",
+  "music_mood": "calm night, minimal pulse",
+
+  "_status": { "images": false, "video": false, "captions": false, "final": false }
+}

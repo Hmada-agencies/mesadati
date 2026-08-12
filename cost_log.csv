@@ -1,0 +1,9 @@
+timestamp,month,post_id,item,units,unit_cost_usd,cost_usd
+2026-08-10T15:26:35.195Z,2026-08,_apitest,image:gemini-2.5-flash-image,1,0.039,0.0390
+2026-08-11T14:15:35.826Z,2026-08,2026-08-11-agency-services,image:gemini-2.5-flash-image,1,0.039,0.0390
+2026-08-11T14:15:44.768Z,2026-08,2026-08-11-agency-services,image:gemini-2.5-flash-image,1,0.039,0.0390
+2026-08-11T14:15:53.185Z,2026-08,2026-08-11-agency-services,image:gemini-2.5-flash-image,1,0.039,0.0390
+2026-08-11T14:16:02.773Z,2026-08,2026-08-11-agency-services,image:gemini-2.5-flash-image,1,0.039,0.0390
+2026-08-11T14:16:10.977Z,2026-08,2026-08-11-agency-services,image:gemini-2.5-flash-image,1,0.039,0.0390
+2026-08-11T14:16:18.113Z,2026-08,2026-08-11-agency-services,image:gemini-2.5-flash-image,1,0.039,0.0390
+2026-08-11T14:16:26.210Z,2026-08,2026-08-11-agency-services,image:gemini-2.5-flash-image,1,0.039,0.0390

@@ -1,0 +1,32 @@
+{
+  "id": "_apitest",
+  "date": "2026-08-10",
+  "pillar": "proof",
+  "lang": "he",
+  "topic": "فحص حي للمصنع — نفس المشهد الأول من بوست يوم 1",
+  "hook": "השעה 23:40",
+  "scenes": [
+    {
+      "n": 1,
+      "duration": 4,
+      "caption": "השעה 23:40",
+      "highlight": "23:40",
+      "visual": "generated",
+      "image_prompt": "cinematic editorial photography, warm amber and deep brown palette, soft directional light, shallow depth of field, premium restaurant mood, 9:16 vertical composition, subject off-center leaving clean negative space in the lower third for text overlay, no text, no letters, no watermark, a closed restaurant at night seen from the empty street, warm light still glowing behind the glass, wet pavement reflections, no people",
+      "animate": true,
+      "motion_prompt": "slow push in"
+    }
+  ],
+  "caption_post": "فحص",
+  "hashtags": [
+    "#מסעדות"
+  ],
+  "cta": "כתוב לי \"בוט\" בדיאם — אשלח לך הדגמה על המסעדה שלך.",
+  "music_mood": "calm night",
+  "_status": {
+    "images": true,
+    "video": false,
+    "captions": true,
+    "final": true
+  }
+}

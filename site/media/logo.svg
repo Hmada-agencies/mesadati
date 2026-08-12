@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="Mesadati">
+  <title>Mesadati</title>
+
+  <!-- badge -->
+  <rect width="512" height="512" rx="112" fill="#1B1712"/>
+  <rect x="24" y="24" width="464" height="464" rx="92" fill="none" stroke="#C08A34" stroke-width="4" opacity="0.35"/>
+
+  <!-- flying bills (prosperity motif) -->
+  <g fill="none" stroke="#E3B463" stroke-width="6" stroke-linejoin="round">
+    <g transform="translate(96 166) rotate(-22)">
+      <rect x="-32" y="-19" width="64" height="38" rx="7"/>
+      <circle cx="0" cy="0" r="8"/>
+    </g>
+    <g transform="translate(418 148) rotate(18)">
+      <rect x="-32" y="-19" width="64" height="38" rx="7"/>
+      <circle cx="0" cy="0" r="8"/>
+    </g>
+    <g transform="translate(80 300) rotate(14)">
+      <rect x="-28" y="-17" width="56" height="34" rx="6"/>
+      <circle cx="0" cy="0" r="7"/>
+    </g>
+    <g transform="translate(432 296) rotate(-16)">
+      <rect x="-28" y="-17" width="56" height="34" rx="6"/>
+      <circle cx="0" cy="0" r="7"/>
+    </g>
+    <g transform="translate(112 406) rotate(-10)">
+      <rect x="-26" y="-15" width="52" height="30" rx="6"/>
+      <circle cx="0" cy="0" r="6"/>
+    </g>
+    <g transform="translate(400 408) rotate(22)">
+      <rect x="-26" y="-15" width="52" height="30" rx="6"/>
+      <circle cx="0" cy="0" r="6"/>
+    </g>
+  </g>
+
+  <!-- chef silhouette -->
+  <g fill="#C08A34">
+    <!-- toque puffs -->
+    <circle cx="209" cy="176" r="42"/>
+    <circle cx="256" cy="152" r="49"/>
+    <circle cx="303" cy="176" r="42"/>
+    <!-- toque band -->
+    <rect x="204" y="192" width="104" height="42" rx="10"/>
+    <!-- head -->
+    <circle cx="256" cy="272" r="46"/>
+    <!-- shoulders / bust -->
+    <path d="M168 404 C168 348 206 320 256 320 C306 320 344 348 344 404 Z"/>
+  </g>
+</svg>

@@ -1,0 +1,13 @@
+.env
+node_modules/
+content/queue/*/images/
+content/queue/*/video/
+content/queue/*/captions/
+content/queue/*/tmp/
+content/queue/*/raw/
+content/queue/*/final.mp4
+brand/fonts/*.ttf
+brand/logo-*.png
+bot/data/
+bot/clients/*.json
+!bot/clients/demo.json

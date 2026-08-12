@@ -1,0 +1,47 @@
+{
+  "id": "_selftest",
+  "date": "2026-08-10",
+  "pillar": "proof",
+  "lang": "he",
+  "topic": "فحص البايبلاين",
+  "hook": "השעה 23:40. לקוח שואל \"פתוחים?\".",
+  "scenes": [
+    {
+      "n": 1,
+      "duration": 3,
+      "caption": "השעה 23:40",
+      "highlight": "23:40",
+      "visual": "static"
+    },
+    {
+      "n": 2,
+      "duration": 3,
+      "caption": "4 הודעות. אף אחת לא נענתה.",
+      "highlight": "4",
+      "visual": "static"
+    },
+    {
+      "n": 3,
+      "duration": 3,
+      "caption": "3 שניות. אוטומטי.",
+      "highlight": "3 שניות",
+      "visual": "static"
+    },
+    {
+      "n": 4,
+      "duration": 3,
+      "caption": "الرد بـ 3 ثواني. أوتوماتيك.",
+      "highlight": "3 ثواني",
+      "visual": "static"
+    }
+  ],
+  "caption_post": "فحص",
+  "hashtags": [
+    "#מסעדות"
+  ],
+  "cta": "כתוב לי \"בוט\" בדיאם",
+  "_status": {
+    "captions": true,
+    "final": true
+  }
+}

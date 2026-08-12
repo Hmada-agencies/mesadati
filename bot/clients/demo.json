@@ -1,0 +1,57 @@
+{
+  "_placeholder": true,
+  "_note": "بيانات مبدئية للتجربة فقط. لما توصل بيانات المطعم الحقيقي: انسخ هاد الملف باسم <slug>.json، عبّيه، وشيل _placeholder، وحط RESTAURANT_SLUG=<slug> بملف .env.",
+
+  "name_he": "מסעדת הדגמה",
+  "name_ar": "مطعم الديمو",
+  "phone": "+972500000000",
+  "address_he": "ירושלים",
+  "address_ar": "القدس",
+  "maps_url": "",
+
+  "hours": {
+    "sun": ["12:00", "23:00"],
+    "mon": ["12:00", "23:00"],
+    "tue": ["12:00", "23:00"],
+    "wed": ["12:00", "23:00"],
+    "thu": ["12:00", "23:30"],
+    "fri": ["11:00", "15:00"],
+    "sat": null
+  },
+
+  "delivery": {
+    "enabled": true,
+    "min_order": 60,
+    "areas": [
+      { "name_he": "מרכז העיר", "name_ar": "وسط البلد", "fee": 15, "eta_min": 35 },
+      { "name_he": "רחביה", "name_ar": "رحافيا", "fee": 20, "eta_min": 45 },
+      { "name_he": "בית חנינא", "name_ar": "بيت حنينا", "fee": 25, "eta_min": 50 }
+    ]
+  },
+
+  "menu": [
+    { "name_he": "חומוס עם פול", "name_ar": "حمص مع فول", "price": 38, "tags": ["vegetarian"] },
+    { "name_he": "שווארמה בלאפה", "name_ar": "شاورما بلافة", "price": 56, "tags": [] },
+    { "name_he": "מנת פלאפל", "name_ar": "صحن فلافل", "price": 34, "tags": ["vegan"] },
+    { "name_he": "סלט ירקות גדול", "name_ar": "سلطة خضار كبيرة", "price": 42, "tags": ["vegan", "gluten_free"] },
+    { "name_he": "מוסקה חצילים", "name_ar": "مسقعة باذنجان", "price": 48, "tags": ["vegetarian"] },
+    { "name_he": "קינוח כנאפה", "name_ar": "كنافة", "price": 32, "tags": ["vegetarian"] }
+  ],
+
+  "reservations": {
+    "enabled": true,
+    "max_people": 12,
+    "min_notice_minutes": 60,
+    "notify_phone": ""
+  },
+
+  "faq": [
+    { "q_he": "יש חניה?", "a_he": "יש חניון ציבורי במרחק 3 דקות הליכה." },
+    { "q_he": "אפשר להביא כלב?", "a_he": "כן, באזור הישיבה בחוץ בלבד." }
+  ],
+
+  "dietary_notes_he": "יש מנות צמחוניות וטבעוניות מסומנות בתפריט. לגבי אלרגנים וכשרות — התשובה תמיד עוברת לצוות המסעדה.",
+
+  "escalation_phone": "",
+  "tone": "ידידותי, קצר, ענייני"
+}

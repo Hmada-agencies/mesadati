@@ -1,0 +1,100 @@
+{
+  "id": "2026-08-11-agency-services",
+  "date": "2026-08-11",
+  "pillar": "proof",
+  "lang": "he",
+  "topic": "לא חסרים לקוחות — מאבדים את אלה שכבר כותבים",
+  "hook": "לא חסרים לך לקוחות. אתה מאבד את אלה שכבר כותבים לך.",
+  "scenes": [
+    {
+      "n": 1,
+      "duration": 3,
+      "caption": "לא חסרים לך לקוחות.",
+      "highlight": "לא חסרים",
+      "visual": "generated",
+      "image_prompt": "cinematic editorial photography, warm amber and deep brown palette, soft directional light, shallow depth of field, premium restaurant mood, 9:16 vertical composition, subject off-center leaving clean negative space in the lower third for text overlay, no text, no letters, no watermark, a busy full restaurant dining room at night seen from the doorway, every table occupied, warm pendant lights, guests blurred and unrecognizable, lively atmosphere",
+      "animate": true,
+      "motion_prompt": "slow push in"
+    },
+    {
+      "n": 2,
+      "duration": 3,
+      "caption": "אתה מאבד את אלה שכבר כותבים לך.",
+      "highlight": "שכבר כותבים לך",
+      "visual": "generated",
+      "image_prompt": "cinematic editorial photography, warm amber and deep brown palette, soft directional light, shallow depth of field, premium restaurant mood, 9:16 vertical composition, subject off-center leaving clean negative space in the lower third for text overlay, no text, no letters, no watermark, a phone face-up on a dark restaurant counter beside a folded apron, screen glowing but content unreadable and out of focus, nobody nearby, end of service atmosphere",
+      "motion_prompt": "subtle handheld drift"
+    },
+    {
+      "n": 3,
+      "duration": 3.5,
+      "caption": "10 הודעות ביום. כמה מהן ענית?",
+      "highlight": "10",
+      "visual": "generated",
+      "image_prompt": "cinematic editorial photography, warm amber and deep brown palette, soft directional light, shallow depth of field, premium restaurant mood, 9:16 vertical composition, subject off-center leaving clean negative space in the lower third for text overlay, no text, no letters, no watermark, chef hands working fast at a busy kitchen pass under warm light, a phone lying forgotten at the edge of the steel counter glowing out of focus, steam and motion blur, hands only",
+      "motion_prompt": "subtle handheld drift"
+    },
+    {
+      "n": 4,
+      "duration": 11,
+      "caption": "24/7 — עונה תוך שניות.",
+      "highlight": "24/7",
+      "visual": "screen",
+      "source_note": "تسجيل شاشة حقيقي عمودي 1080×1920، بدون قص وبدون تسريع. شغّل «npm run bot:chat» أو واتساب من رقم تاني، واكتب بالعبري بالترتيب: (1) «היי, פתוחים עכשיו?» — استنى الرد. (2) «יש מקום ל-4 מחר ב-20:00?» — استنى الرد. (3) اكتب اسم. (4) لازم يبين تأكيد الحجز. سجّل من لحظة إرسال أول رسالة. الطول المطلوب 11 ثانية على الأقل. اسم المطعم يلي بيبين هو «מסעדת הדגמה» — مقصود، عشان ما حدا يفهم إنه زبون حقيقي. ممنوع محادثة مولّدة أو معادة تمثيلها."
+    },
+    {
+      "n": 5,
+      "duration": 4,
+      "caption": "הלקוח שהזמין פעם אחת נשמר במערכת וחוזר בזמן הנכון.",
+      "highlight": "נשמר במערכת",
+      "visual": "generated",
+      "image_prompt": "cinematic editorial photography, warm amber and deep brown palette, soft directional light, shallow depth of field, premium restaurant mood, 9:16 vertical composition, subject off-center leaving clean negative space in the lower third for text overlay, no text, no letters, no watermark, a waiter hands setting a table for two by a window, brass cutlery placed with care, warm evening light, welcoming returning guests feeling, hands only, no faces",
+      "motion_prompt": "slow pan left"
+    },
+    {
+      "n": 6,
+      "duration": 3,
+      "caption": "אתר. מעקב לקוחות. סרטונים. הכול במקום אחד.",
+      "highlight": "הכול במקום אחד",
+      "visual": "generated",
+      "image_prompt": "cinematic editorial photography, warm amber and deep brown palette, soft directional light, shallow depth of field, premium restaurant mood, 9:16 vertical composition, subject off-center leaving clean negative space in the lower third for text overlay, no text, no letters, no watermark, wide interior of a premium restaurant just before opening, chairs neatly arranged, warm brass fixtures, empty and calm, deep perspective down the room, no people",
+      "motion_prompt": "gentle parallax"
+    },
+    {
+      "n": 7,
+      "duration": 2.5,
+      "caption": "3 המסעדות הראשונות — הבוט בחינם.",
+      "highlight": "בחינם",
+      "visual": "generated",
+      "image_prompt": "cinematic editorial photography, warm amber and deep brown palette, soft directional light, shallow depth of field, premium restaurant mood, 9:16 vertical composition, subject off-center leaving clean negative space in the lower third for text overlay, no text, no letters, no watermark, three identical place settings in a row on a dark wooden table, brass cutlery and folded linen napkins, receding into soft focus, single warm light source, no people",
+      "motion_prompt": "slow dolly along the table"
+    },
+    {
+      "n": 8,
+      "duration": 4,
+      "caption": "כתוב לי \"בוט\" בדיאם",
+      "highlight": "בוט",
+      "visual": "generated",
+      "image_prompt": "cinematic editorial photography, warm amber and deep brown palette, soft directional light, shallow depth of field, premium restaurant mood, 9:16 vertical composition, subject off-center leaving clean negative space in the lower third for text overlay, no text, no letters, no watermark, close up of a hand holding a phone with the screen dark and unreadable, warm restaurant bokeh lights behind, calm confident mood, hand only",
+      "motion_prompt": "gentle parallax"
+    }
+  ],
+  "caption_post": "רוב המסעדנים חושבים שהם צריכים יותר לקוחות.\nברוב המקרים הלקוחות כבר פנו — ופשוט לא קיבלו מענה.\n\nהודעה שנשארת בלי תשובה חצי שעה הולכת למסעדה הבאה ברשימה.\nהבוט עונה תוך שניות, 24/7, ומקבל הזמנות מקום — בעברית ובערבית.\n\nוזה רק החלק הראשון: אתר עם תפריט, מעקב אחרי לקוחות שכבר הזמינו, וסרטונים למסעדה.\n\nהסרטון מציג הדגמה על מסעדה לדוגמה, לא על לקוח.\n3 המסעדות הראשונות מקבלות את הבוט בחינם — בתמורה לאישור להשתמש בשם המסעדה כדוגמה ולמשפט המלצה קצר, רק אם תהיו מרוצים.\n\nכתוב לי \"בוט\" בדיאם — אשלח לך הדגמה על המסעדה שלך.",
+  "hashtags": [
+    "#מסעדות",
+    "#מסעדנים",
+    "#בעלי_עסקים",
+    "#וואטסאפ_עסקי",
+    "#שירות_לקוחות",
+    "#עסקים_קטנים",
+    "#ירושלים"
+  ],
+  "cta": "כתוב לי \"בוט\" בדיאם — אשלח לך הדגמה על המסעדה שלך.",
+  "music_mood": "confident minimal, steady pulse",
+  "_status": {
+    "images": true,
+    "video": false,
+    "captions": true,
+    "final": false
+  }
+}
