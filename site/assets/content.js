@@ -21,24 +21,36 @@ export const waLink = (lang) =>
 
 /** محادثة عبرية حقيقية — البوت رد فيها فعلياً، بما فيها رفض اختراع سعر. */
 const CHAT_HE = [
-  { from: "user", t: "23:41", text: "היי, פתוחים עכשיו?" },
-  { from: "bot", t: "23:41", text: "היי, אנחנו סגורים כרגע. שעות הפתיחה שלנו היום (רביעי) הן 12:00–23:00." },
-  { from: "user", t: "23:42", text: "יש מקום ל-4 מחר ב-20:00?" },
-  { from: "bot", t: "23:42", text: "נשמח לארח אתכם! באיזה שם לרשום את ההזמנה?" },
-  { from: "user", t: "23:42", text: "חמאדה" },
-  { from: "bot", t: "23:43", text: "ההזמנה אושרה! מחכים לכם מחר (13/08) בשעה 20:00 ל-4 אנשים על שם חמאדה." },
-  { from: "user", t: "23:44", text: "כמה עולה הסטייק אנטריקוט?" },
-  { from: "bot", t: "23:44", text: "אין לי מידע על מנה זו בתפריט שלנו. מעביר אותך לצוות המסעדה שיחזור אליך בהקדם.", flag: "escalate" },
+  { from: "user", t: "20:12", text: "היי, פתוחים עכשיו?" },
+  { from: "bot", t: "20:12", text: "היי! כן, אנחנו פתוחים היום עד השעה 23:00." },
+  { from: "user", t: "20:13", text: "יש מקום ל-4 מחר ב-20:00?" },
+  { from: "bot", t: "20:13", text: "כן, יש מקום! על איזה שם לרשום את ההזמנה?" },
+  { from: "user", t: "20:13", text: "משה" },
+  { from: "bot", t: "20:14", text: "ההזמנה אושרה! שמורים לכם 4 מקומות על שם משה למחר, 13/08, בשעה 20:00." },
+  { from: "user", t: "20:15", text: "כמה עולה הסטייק אנטריקוט?" },
+  { from: "bot", t: "20:15", text: "אין לי מידע על סטייק אנטריקוט בתפריט שלנו, אני מעביר את הפנייה לצוות המסעדה שיחזור אליך בהקדם.", flag: "escalate" },
 ];
 
 /** محادثة عربية حقيقية — نفس البوت، نفس الملف. */
 const CHAT_AR = [
-  { from: "user", t: "23:41", text: "مرحبا، بتوصلوا لبيت حنينا؟" },
-  { from: "bot", t: "23:41", text: "مرحباً، نعم نوصل لبيت حنينا. رسوم التوصيل 25 شيكل ووقت التوصيل حوالي 50 دقيقة (الحد الأدنى للطلب 60 شيكل)." },
-  { from: "user", t: "23:42", text: "في مكان لـ 3 اشخاص بكرا الساعة 8 المسا؟" },
-  { from: "bot", t: "23:42", text: "أكيد، ممكن أعرف بأي اسم أسجل الحجز؟" },
-  { from: "user", t: "23:43", text: "محمد" },
-  { from: "bot", t: "23:43", text: "تم تأكيد حجزك باسم محمد لـ 3 أشخاص لتاريخ غد الخميس 13/08/2026 الساعة 20:00. أهلاً وسهلاً بكم!" },
+  { from: "user", t: "20:12", text: "مرحبا، بتوصلوا لبيت حنينا؟" },
+  { from: "bot", t: "20:12", text: "مرحباً، نعم نوصل لبيت حنينا. رسوم التوصيل 25 شيكل ووقت التوصيل حوالي 50 دقيقة (الحد الأدنى للطلب 60 شيكل)." },
+  { from: "user", t: "20:13", text: "في مكان لـ 3 اشخاص بكرا الساعة 8 المسا؟" },
+  { from: "bot", t: "20:13", text: "أكيد، ممكن أعرف بأي اسم أسجل الحجز؟" },
+  { from: "user", t: "20:14", text: "محمد" },
+  { from: "bot", t: "20:14", text: "تم تأكيد حجزك باسم محمد لـ 3 أشخاص لتاريخ غد الخميس 13/08/2026 الساعة 20:00. أهلاً وسهلاً بكم!" },
+];
+
+/** محادثة إنجليزية حقيقية — نفس البوت، نفس الملف. الإنجليزي مدعوم بـ bot/prompts/system.md. */
+const CHAT_EN = [
+  { from: "user", t: "20:12", text: "Hi, are you open now?" },
+  { from: "bot", t: "20:12", text: "Hi! Yes, we are open today until 23:00." },
+  { from: "user", t: "20:13", text: "Do you have a table for 4 tomorrow at 8pm?" },
+  { from: "bot", t: "20:13", text: "Yes, we have availability for 4 people tomorrow at 20:00. May I have your name to complete the reservation?" },
+  { from: "user", t: "20:13", text: "John" },
+  { from: "bot", t: "20:14", text: "Your table for 4 under the name John is confirmed for tomorrow, August 13th, at 20:00!" },
+  { from: "user", t: "20:15", text: "How much is the ribeye steak?" },
+  { from: "bot", t: "20:15", text: "I don't have information about a ribeye steak on our menu, so I am connecting you to our team to help you with that. Someone will get back to you shortly!", flag: "escalate" },
 ];
 
 export const T = {
@@ -67,7 +79,7 @@ export const T = {
       title: "שלוש דליפות שקורות בכל יום",
       items: [
         { h: "הודעה שלא נענתה", p: "הלקוח שולח לשלוש מסעדות. מי שעונה ראשון מקבל את ההזמנה." },
-        { h: "לקוח שהזמין פעם אחת", p: "הוא היה מרוצה. הוא פשוט לא נזכר בכם שוב." },
+        { h: "לקוח שהזמין פעם אחת", p: "הוא היה מרוצה. הוא פשוט לא נזכר בכם שוב.", p2: "אנחנו מגדילים את הסיכוי שהוא יחזור." },
         { h: "אין לאן להפנות", p: "בלי אתר, כל שאלה על תפריט או שעות חוזרת אליכם כהודעה." },
       ],
     },
@@ -79,6 +91,8 @@ export const T = {
       caption:
         "הבוט לא המציא מחיר. שאלה שאין עליה תשובה בקובץ המסעדה עוברת לצוות — זה הכלל הראשון שלו, ובגללו הוא לא יביך אתכם מול לקוח.",
       chat: CHAT_HE,
+      restName: "מסעדת הדגמה",
+      avatar: "מ",
       escalateLabel: "הועבר לצוות המסעדה",
       a11yIntro: "תמליל השיחה:",
       userLabel: "לקוח",
@@ -90,7 +104,7 @@ export const T = {
       items: [
         {
           h: "בוט וואטסאפ",
-          p: "עונה ללקוחות תוך שניות, מסביב לשעון, ומקבל הזמנות מקום. עברית וערבית באותה שיחה.",
+          p: "עונה ללקוחות תוך שניות, מסביב לשעון, ומקבל הזמנות מקום. עברית, ערבית ואנגלית באותה שיחה.",
           ticks: ["שעות, תפריט, משלוחים", "הזמנת מקום עם אישור", "מעביר אליכם מה שהוא לא יודע"],
         },
         {
@@ -158,7 +172,7 @@ export const T = {
       sub: "נסתכל על מה שיש לכם היום ונגיד לכם מה כדאי לשנות — גם אם לא תעבדו איתנו.",
       wa: "לכתוב בוואטסאפ",
       tel: "להתקשר",
-      hours: "זמינים ראשון–חמישי, 09:00–20:00",
+      hours: "זמינים בוואטסאפ 24 שעות ביממה",
     },
     footer: {
       disclaimer: "ההדגמות באתר מבוססות על מסעדה לדוגמה, לא על לקוח.",
@@ -189,14 +203,14 @@ export const T = {
       cta2: "شوف البوت وهو بيرد",
       note: "استشارة كاملة، بدون تكلفة وبدون التزام.",
       badge: "3 رسائل ما انردت",
-      msgs: ["مفتوحين هلق؟", "في مكان لـ 4 بكرا؟", "في أكل نباتي؟"],
+      msgs: ["فاتحين هلق؟", "في مكان لـ 4 بكرا؟", "في أكل نباتي؟"],
     },
     pain: {
       eyebrow: "شو بيصير اليوم",
       title: "تلات تسريبات بتصير كل يوم",
       items: [
         { h: "رسالة ما انردت", p: "الزبون بيبعت لتلات مطاعم. يلي بيرد أول بياخد الطلب." },
-        { h: "زبون طلب مرة وحدة", p: "كان مبسوط. بس ما تذكّركم مرة تانية." },
+        { h: "زبون طلب مرة وحدة", p: "كان مبسوط. بس ما تذكّركم مرة تانية.", p2: "احنا بنرفعلك احتمالية عودة الزبون." },
         { h: "ما في وين تحوّلهم", p: "بدون موقع، كل سؤال عن المنيو أو الساعات بيرجعلك كرسالة." },
       ],
     },
@@ -206,9 +220,11 @@ export const T = {
       sub: "محادثة حقيقية مع البوت، على مطعم تجريبي.",
       replay: "شغّل من جديد",
       caption:
-        "البوت ما اخترع ولا معلومة. أي سؤال ما إله جواب بملف المطعم بينحوّل للطاقم — هاي قاعدته الأولى، وبسببها ما بيحرجك قدام زبون.",
+        "البوت ما اخترع ولا معلومة. أي سؤال ما إله جواب بملف المطعم بيحوّله للمطعم مباشرة — هاي قاعدته الأولى، وبسببها ما بيحرجك قدام زبون.",
       chat: CHAT_AR,
-      escalateLabel: "انحوّل لطاقم المطعم",
+      restName: "مطعم الديمو",
+      avatar: "م",
+      escalateLabel: "انحوّل للمطعم مباشرة",
       a11yIntro: "نص المحادثة:",
       userLabel: "زبون",
       botLabel: "البوت",
@@ -219,8 +235,8 @@ export const T = {
       items: [
         {
           h: "بوت واتساب",
-          p: "بيرد على الزباين خلال ثواني، على مدار الساعة، وبياخد حجوزات. عربي وعبري بنفس المحادثة.",
-          ticks: ["ساعات، منيو، توصيل", "حجز طاولة مع تأكيد", "بيحوّلك يلي ما بيعرفه"],
+          p: "بيرد على الزباين خلال ثواني، على مدار الساعة، وبياخد حجوزات. عربي وعبري وإنجليزي بنفس المحادثة.",
+          ticks: ["ساعات، منيو، توصيل", "حجز طاولة مع تأكيد", "بيحوّلك للمطعم لما ما بيعرف"],
         },
         {
           h: "موقع للمطعم",
@@ -269,7 +285,7 @@ export const T = {
         },
         {
           q: "شو بصير إذا البوت غلط؟",
-          a: "هو ما بيخترع. أي سؤال ما إله جواب بملف المطعم بينحوّلك. أسئلة الحساسية والكشير والحلال بتنحوّل دائماً، حتى لو الجواب مبين واضح.",
+          a: "هو ما بيخترع. أي سؤال ما إله جواب بملف المطعم بيحوّله للمطعم مباشرة. أسئلة الحساسية والكشير والحلال بتتحوّل للمطعم دائماً، حتى لو الجواب مبين واضح.",
         },
         {
           q: "بيستبدل موظف؟",
@@ -287,7 +303,7 @@ export const T = {
       sub: "منشوف شو عندك اليوم ومنقلك شو بينفع تغيّر — حتى لو ما اشتغلت معنا.",
       wa: "احكي بالواتساب",
       tel: "اتصل",
-      hours: "متاحين الأحد–الخميس، 09:00–20:00",
+      hours: "متاحين بالواتساب 24 ساعة",
     },
     footer: {
       disclaimer: "الديموهات بالموقع مبنية على مطعم تجريبي، مش على زبون.",
@@ -325,19 +341,21 @@ export const T = {
       title: "Three leaks, every single day",
       items: [
         { h: "A message goes unanswered", p: "The customer messaged three restaurants. Whoever answers first gets the booking." },
-        { h: "A one-time customer", p: "They were happy. They just never thought of you again." },
+        { h: "A one-time customer", p: "They were happy. They just never thought of you again.", p2: "We raise the odds they come back." },
         { h: "Nowhere to point them", p: "With no website, every question about the menu or hours comes back as a message." },
       ],
     },
     demo: {
       eyebrow: "Demo",
       title: "This is the bot. Judge for yourself.",
-      sub: "A real conversation with the bot, in Hebrew, for a sample restaurant. Watch the last question.",
+      sub: "A real conversation with the bot, for a sample restaurant. Watch the last question.",
       replay: "Replay",
       caption:
         "The bot invented nothing. Any question the restaurant's file doesn't answer goes to the team — that's its first rule, and it's why it won't embarrass you in front of a customer.",
-      chat: CHAT_HE,
-      escalateLabel: "Handed to the restaurant team",
+      chat: CHAT_EN,
+      restName: "Sample Restaurant",
+      avatar: "S",
+      escalateLabel: "Handed to the restaurant",
       a11yIntro: "Conversation transcript:",
       userLabel: "Customer",
       botLabel: "The bot",
@@ -348,7 +366,7 @@ export const T = {
       items: [
         {
           h: "WhatsApp bot",
-          p: "Answers customers in seconds, around the clock, and takes table reservations. Hebrew and Arabic in the same conversation.",
+          p: "Answers customers in seconds, around the clock, and takes table reservations. Hebrew, Arabic and English in the same conversation.",
           ticks: ["Hours, menu, delivery", "Reservations with confirmation", "Hands you anything it doesn't know"],
         },
         {
@@ -416,7 +434,7 @@ export const T = {
       sub: "We'll look at what you have today and tell you what's worth changing — even if you don't work with us.",
       wa: "Message on WhatsApp",
       tel: "Call",
-      hours: "Available Sunday–Thursday, 09:00–20:00",
+      hours: "Available on WhatsApp 24 hours a day",
     },
     footer: {
       disclaimer: "Demonstrations on this site are based on a sample restaurant, not on a client.",

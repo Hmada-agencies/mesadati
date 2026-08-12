@@ -67,17 +67,29 @@ html,body{width:${VIDEO.width}px;height:${VIDEO.height}px;background:transparent
 </body></html>`;
 }
 
+/**
+ * بيحوّل اللوجو لنسخة 192px شفافة للواترمارك.
+ * بيشتغل مع PNG أو SVG — بينحمّل كـ data URI عشان يمرق من قيود file:// بالمتصفح.
+ */
 async function rasterizeLogo(browser) {
   if (fs.existsSync(PATHS.logoPng) || !fs.existsSync(PATHS.logoDark)) return;
-  const svg = fs.readFileSync(PATHS.logoDark, "utf8");
+
+  const ext = path.extname(PATHS.logoDark).toLowerCase();
+  const mime = ext === ".svg" ? "image/svg+xml" : ext === ".jpg" ? "image/jpeg" : "image/png";
+  const dataUri = `data:${mime};base64,${fs.readFileSync(PATHS.logoDark).toString("base64")}`;
+
   const page = await browser.newPage();
   await page.setViewport({ width: 192, height: 192, deviceScaleFactor: 1 });
   await page.setContent(
     `<html><body style="margin:0;background:transparent">
-     <div style="width:192px;height:192px">${svg.replace(/width="512"\s+height="512"/, 'width="192" height="192"')}</div>
+     <img src="${dataUri}" style="width:192px;height:192px;object-fit:contain;display:block">
      </body></html>`,
     { waitUntil: "load" }
   );
+  await page.evaluate(() => {
+    const img = document.querySelector("img");
+    return img.complete ? true : new Promise((r) => (img.onload = () => r(true)));
+  });
   await page.screenshot({ path: PATHS.logoPng, omitBackground: true });
   await page.close();
   console.log(`  ✓ اللوجو → ${path.relative(PATHS.root, PATHS.logoPng)}`);

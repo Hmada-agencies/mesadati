@@ -27,7 +27,8 @@ export const PATHS = {
   queue: path.join(ROOT, "content", "queue"),
   costLog: path.join(ROOT, "cost_log.csv"),
   tracker: path.join(ROOT, "tracker.csv"),
-  logoDark: path.join(ROOT, "brand", "mesadati-chef-badge-dark.svg"),
+  // اللوجو الأساسي — PNG شفاف 512. النسخة 192 بتتولد منه تلقائياً للواترمارك.
+  logoDark: path.join(ROOT, "brand", "mesadati-logo-512.png"),
   logoPng: path.join(ROOT, "brand", "logo-192.png"),
 };
 
